@@ -141,6 +141,7 @@ return {
       dockerls = {},
       sqlls = {},
       terraformls = {},
+      rust_analyzer = {},
       jsonls = {},
       yamlls = {},
       lua_ls = {

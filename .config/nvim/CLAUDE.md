@@ -19,7 +19,7 @@ Personal Neovim configuration using **lazy.nvim** as the plugin manager. Part of
 - **conform.nvim** for manual formatting with `<leader>f`
 - **Mason** manages LSP servers and tools — servers are defined in `lua/plugins/lsp.lua` and auto-installed
 - **LazyDev** provides Neovim Lua API and plugin-library completion without loading the entire runtime into LuaLS
-- **LSP servers configured**: ts_ls, ruff, basedpyright, html, emmet_ls, cssls, tailwindcss, dockerls, sqlls, terraformls, jsonls, yamlls, lua_ls. For Python, basedpyright provides language intelligence and type checking; Ruff provides lint diagnostics and code actions; Conform handles formatting.
+- **LSP servers configured**: ts_ls, ruff, basedpyright, html, emmet_ls, cssls, tailwindcss, dockerls, sqlls, terraformls, rust_analyzer, jsonls, yamlls, lua_ls. For Python, basedpyright provides language intelligence and type checking; Ruff provides lint diagnostics and code actions; Conform handles formatting.
 - **Formatters**: stylua (Lua), ruff_format (Python), prettier (JS/TS/CSS/HTML/JSON/Markdown)
 - **vim-tmux-navigator** for seamless tmux/nvim split navigation
 - **Git workflow**: CodeDiff (`<leader>gs`/`<leader>gm`) for reviewing status, diffs, and merge conflicts; Gitsigns for gutter signs and inline blame (no keymaps, always on); a `checktime` autocmd on focus/buffer-enter/cursor-hold reloads buffers changed outside Neovim

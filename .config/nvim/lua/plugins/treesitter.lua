@@ -24,6 +24,7 @@ return {
       'java',
       'groovy',
       'go',
+      'rust',
       'gitignore',
       'graphql',
       'yaml',
