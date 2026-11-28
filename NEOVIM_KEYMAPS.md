@@ -86,19 +86,20 @@ These mappings are available when an LSP is attached to the current buffer.
 | --- | --- |
 | Open Git status, or choose/resolve conflicted files | `Space g s` |
 | Resolve current conflicted file | `Space g m` |
-| Open repository history | `Space g h` |
-| Open current-file history | `Space g H` |
-| Blame current line | `Space g b` |
-| Open full-file blame | `Space g B` |
-| Toggle inline blame | `Space g t` |
-| Next/previous changed hunk | `]h` / `[h` |
-| Preview hunk | `Space h p` |
-| Stage hunk | `Space h s` |
-| Reset hunk | `Space h r` |
+| Next/previous file | `]f` / `[f` |
+| Next/previous hunk | `]c` / `[c` |
+| Open selected file | `Enter` |
+| Stage/unstage file | `-` |
+| Discard file (asks first) | `X` |
+| Stage/unstage/discard hunk | `Space h s` / `Space h u` / `Space h r` |
+| Refresh | `R` |
 | Next/previous merge conflict | `]x` / `[x` |
 | Accept incoming/current conflict | `Space c t` / `Space c o` |
 | Accept both conflict versions | `Space c b` |
 | Close CodeDiff | `q` or `Esc` |
+
+These are CodeDiff's default keymaps. Gitsigns shows gutter change bars and
+inline blame on the current line automatically, with no keymaps of its own.
 
 ## Completion
 

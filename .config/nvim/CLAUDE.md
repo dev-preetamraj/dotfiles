@@ -9,19 +9,20 @@ Personal Neovim configuration using **lazy.nvim** as the plugin manager. Part of
 ## Architecture
 
 - `init.lua` — Entry point: loads core modules, bootstraps lazy.nvim, registers all plugins
-- `lua/core/options.lua` — Vim options (tabs=4 spaces, relative line numbers, no swap/backup)
+- `lua/core/options.lua` — Vim options (tabs=4 spaces, absolute line numbers, no swap/backup)
 - `lua/core/keymaps.lua` — Global keymaps (leader is `<Space>`)
 - `lua/plugins/*.lua` — Each file returns a lazy.nvim plugin spec table
 
 ## Key Design Decisions
 
-- **Nord colorscheme** with transparent background by default (`<leader>bg` toggles)
+- **Catppuccin (macchiato) colorscheme**, opaque by default (`<leader>bg` toggles transparent background)
 - **conform.nvim** for manual formatting with `<leader>f`
 - **Mason** manages LSP servers and tools — servers are defined in `lua/plugins/lsp.lua` and auto-installed
 - **LazyDev** provides Neovim Lua API and plugin-library completion without loading the entire runtime into LuaLS
-- **LSP servers configured**: ts_ls, ruff, pylsp, html, emmet_ls, cssls, tailwindcss, dockerls, sqlls, terraformls, jsonls, yamlls, lua_ls. For Python, pylsp provides language intelligence and Ruff provides diagnostics and code actions; Conform handles formatting.
+- **LSP servers configured**: ts_ls, ruff, basedpyright, html, emmet_ls, cssls, tailwindcss, dockerls, sqlls, terraformls, jsonls, yamlls, lua_ls. For Python, basedpyright provides language intelligence and type checking; Ruff provides lint diagnostics and code actions; Conform handles formatting.
 - **Formatters**: stylua (Lua), ruff_format (Python), prettier (JS/TS/CSS/HTML/JSON/Markdown)
 - **vim-tmux-navigator** for seamless tmux/nvim split navigation
+- **Git workflow**: CodeDiff (`<leader>gs`/`<leader>gm`) for reviewing status, diffs, and merge conflicts; Gitsigns for gutter signs and inline blame (no keymaps, always on); a `checktime` autocmd on focus/buffer-enter/cursor-hold reloads buffers changed outside Neovim
 
 ## Formatting & Style
 

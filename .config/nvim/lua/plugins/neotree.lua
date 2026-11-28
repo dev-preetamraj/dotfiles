@@ -69,6 +69,7 @@ return {
         },
       },
       filesystem = {
+        use_libuv_file_watcher = true,
         window = {
           mappings = {
             ['Y'] = function(state)
@@ -112,6 +113,5 @@ return {
 
     vim.keymap.set('n', '\\', '<cmd>Neotree reveal<CR>', { desc = 'Reveal file in Neo-tree' })
     vim.keymap.set('n', '<leader>e', '<cmd>Neotree toggle position=left<CR>', { desc = 'Toggle Neo-tree' })
-    vim.keymap.set('n', '<leader>ngs', '<cmd>Neotree float git_status<CR>', { desc = 'Open Git status' })
   end,
 }
