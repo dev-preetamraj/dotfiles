@@ -40,3 +40,8 @@ delivery = "system"
 [theme]
 name = "catppuccin"
 auto_switch = false
+
+[[keys.command]]
+key = "prefix+backspace"
+type = "shell"
+command = "/Users/preetam/.local/share/uv/tools/captain-barbossa/bin/python -I -m captain_barbossa panel return \"$HERDR_ACTIVE_PANE_ID\""
